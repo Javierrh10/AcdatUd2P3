@@ -183,8 +183,11 @@ public class MiniAdminSwitch {
         switch ( permiso){
             case "lectura":
                 if (f.setReadable(activar, false)){
-                    
+                    System.out.println("Permiso de lectura cambiado con éxito.");
+                } else {
+                    System.err.println("No se pudo cambiar el permiso de lectura.");
                 }
+            case "escritura":
         }
 
 
